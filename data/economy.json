@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T04:47:42+00:00",
+ "generated_at": "2026-12-02T12:32:30+00:00",
  "metrics": [
   {
    "id": "cpi",
@@ -817,19 +817,15 @@
    "unit": "m",
    "kind": "level",
    "decimals": 2,
-   "value": 7.523,
-   "display": "7.52m",
-   "date": "2026-09-01",
-   "period": "September 2026",
-   "change": 0.333,
-   "summary": "Job openings stood at 7.52m in September 2026, up from 7.19m.",
+   "value": 7.739,
+   "display": "7.74m",
+   "date": "2026-10-01",
+   "period": "October 2026",
+   "change": 0.214,
+   "summary": "Job openings stood at 7.74m in October 2026, up from 7.53m.",
    "source": "BLS, JOLTS",
    "source_url": "https://www.bls.gov/jlt/",
    "history": [
-    [
-     "2023-10-01",
-     8.58
-    ],
     [
      "2023-11-01",
      8.602
@@ -968,7 +964,11 @@
     ],
     [
      "2026-09-01",
-     7.523
+     7.525
+    ],
+    [
+     "2026-10-01",
+     7.739
     ]
    ],
    "stale": false
@@ -981,17 +981,13 @@
    "decimals": 2,
    "value": 4.0,
    "display": "3.75% to 4.00%",
-   "date": "2026-11-30",
-   "period": "Nov 30, 2026",
+   "date": "2026-12-01",
+   "period": "Dec 1, 2026",
    "change": 0.0,
-   "summary": "The Federal Reserve's target rate is 3.75% to 4.00% as of Nov 30, 2026, unchanged from Oct 31, 2026.",
+   "summary": "The Federal Reserve's target rate is 3.75% to 4.00% as of Dec 1, 2026, unchanged from Nov 30, 2026.",
    "source": "Federal Reserve, via FRED",
    "source_url": "https://fred.stlouisfed.org/series/DFEDTARU",
    "history": [
-    [
-     "2023-12-31",
-     5.5
-    ],
     [
      "2024-01-31",
      5.5
@@ -1131,6 +1127,10 @@
     [
      "2026-11-30",
      4.0
+    ],
+    [
+     "2026-12-01",
+     4.0
     ]
    ],
    "stale": false
@@ -1141,12 +1141,12 @@
    "unit": "%",
    "kind": "level",
    "decimals": 2,
-   "value": 4.94,
-   "display": "4.94%",
-   "date": "2026-11-27",
-   "period": "Nov 27, 2026",
-   "change": 0.0,
-   "summary": "The 10-year Treasury yield was 4.94% as of Nov 27, 2026, unchanged from Oct 30, 2026. It sits 0.25 points above the 2-year yield.",
+   "value": 4.93,
+   "display": "4.93%",
+   "date": "2026-11-30",
+   "period": "Nov 30, 2026",
+   "change": -0.01,
+   "summary": "The 10-year Treasury yield was 4.93% as of Nov 30, 2026, down from 4.94%. It sits 0.19 points above the 2-year yield.",
    "source": "U.S. Treasury, via FRED",
    "source_url": "https://fred.stlouisfed.org/series/DGS10",
    "history": [
@@ -1291,8 +1291,8 @@
      4.94
     ],
     [
-     "2026-11-27",
-     4.94
+     "2026-11-30",
+     4.93
     ]
    ],
    "stale": false
