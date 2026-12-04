@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T16:41:22+00:00",
+ "generated_at": "2026-12-04T22:03:38+00:00",
  "metrics": [
   {
    "id": "cpi",
@@ -331,19 +331,15 @@
    "unit": "%",
    "kind": "level",
    "decimals": 1,
-   "value": 4.1,
-   "display": "4.1%",
-   "date": "2026-10-01",
-   "period": "October 2026",
+   "value": 4.0,
+   "display": "4.0%",
+   "date": "2026-11-01",
+   "period": "November 2026",
    "change": -0.1,
-   "summary": "The unemployment rate was 4.1% in October 2026, down from 4.2%.",
+   "summary": "The unemployment rate was 4.0% in November 2026, down from 4.1%.",
    "source": "BLS, Current Population Survey",
    "source_url": "https://www.bls.gov/cps/",
    "history": [
-    [
-     "2023-10-01",
-     3.9
-    ],
     [
      "2023-11-01",
      3.7
@@ -483,6 +479,10 @@
     [
      "2026-10-01",
      4.1
+    ],
+    [
+     "2026-11-01",
+     4.0
     ]
    ],
    "stale": false
@@ -493,19 +493,15 @@
    "unit": "k",
    "kind": "diff",
    "decimals": 0,
-   "value": 165.0,
-   "display": "+165k",
-   "date": "2026-10-01",
-   "period": "October 2026",
-   "change": 105.0,
-   "summary": "Employers added 165k jobs in October 2026, after 60k the month before.",
+   "value": -6.0,
+   "display": "-6k",
+   "date": "2026-11-01",
+   "period": "November 2026",
+   "change": -150.0,
+   "summary": "Employers cut 6k jobs in November 2026, after 144k the month before.",
    "source": "BLS, Current Employment Statistics",
    "source_url": "https://www.bls.gov/ces/",
    "history": [
-    [
-     "2023-11-01",
-     127.0
-    ],
     [
      "2023-12-01",
      154.0
@@ -640,11 +636,15 @@
     ],
     [
      "2026-09-01",
-     60.0
+     3.0
     ],
     [
      "2026-10-01",
-     165.0
+     144.0
+    ],
+    [
+     "2026-11-01",
+     -6.0
     ]
    ],
    "stale": false
@@ -655,19 +655,15 @@
    "unit": "%",
    "kind": "yoy",
    "decimals": 1,
-   "value": 3.12,
-   "display": "3.1%",
-   "date": "2026-10-01",
-   "period": "October 2026",
-   "change": -0.04,
-   "summary": "Average hourly pay was up 3.1% from a year earlier in October 2026, down from 3.2%.",
+   "value": 2.97,
+   "display": "3.0%",
+   "date": "2026-11-01",
+   "period": "November 2026",
+   "change": -0.21,
+   "summary": "Average hourly pay was up 3.0% from a year earlier in November 2026, down from 3.2%.",
    "source": "BLS, Current Employment Statistics",
    "source_url": "https://www.bls.gov/ces/",
    "history": [
-    [
-     "2023-11-01",
-     4.11
-    ],
     [
      "2023-12-01",
      4.1
@@ -802,11 +798,15 @@
     ],
     [
      "2026-09-01",
-     3.16
+     3.22
     ],
     [
      "2026-10-01",
-     3.12
+     3.18
+    ],
+    [
+     "2026-11-01",
+     2.97
     ]
    ],
    "stale": false
@@ -981,10 +981,10 @@
    "decimals": 2,
    "value": 4.0,
    "display": "3.75% to 4.00%",
-   "date": "2026-12-03",
-   "period": "Dec 3, 2026",
+   "date": "2026-12-04",
+   "period": "Dec 4, 2026",
    "change": 0.0,
-   "summary": "The Federal Reserve's target rate is 3.75% to 4.00% as of Dec 3, 2026, unchanged from Nov 30, 2026.",
+   "summary": "The Federal Reserve's target rate is 3.75% to 4.00% as of Dec 4, 2026, unchanged from Nov 30, 2026.",
    "source": "Federal Reserve, via FRED",
    "source_url": "https://fred.stlouisfed.org/series/DFEDTARU",
    "history": [
@@ -1129,7 +1129,7 @@
      4.0
     ],
     [
-     "2026-12-03",
+     "2026-12-04",
      4.0
     ]
    ],
@@ -1141,12 +1141,12 @@
    "unit": "%",
    "kind": "level",
    "decimals": 2,
-   "value": 5.06,
-   "display": "5.06%",
-   "date": "2026-12-01",
-   "period": "Dec 1, 2026",
-   "change": 0.13,
-   "summary": "The 10-year Treasury yield was 5.06% as of Dec 1, 2026, up from 4.93%. It sits 0.22 points above the 2-year yield.",
+   "value": 5.08,
+   "display": "5.08%",
+   "date": "2026-12-03",
+   "period": "Dec 3, 2026",
+   "change": 0.15,
+   "summary": "The 10-year Treasury yield was 5.08% as of Dec 3, 2026, up from 4.93%. It sits 0.22 points above the 2-year yield.",
    "source": "U.S. Treasury, via FRED",
    "source_url": "https://fred.stlouisfed.org/series/DGS10",
    "history": [
@@ -1291,8 +1291,8 @@
      4.93
     ],
     [
-     "2026-12-01",
-     5.06
+     "2026-12-03",
+     5.08
     ]
    ],
    "stale": false
@@ -1305,17 +1305,13 @@
    "decimals": 2,
    "value": 7.21,
    "display": "7.21%",
-   "date": "2026-11-25",
-   "period": "Nov 25, 2026",
-   "change": -0.03,
-   "summary": "The average 30-year mortgage rate was 7.21% as of Nov 25, 2026, down from 7.24%.",
+   "date": "2026-12-03",
+   "period": "Dec 3, 2026",
+   "change": 0.0,
+   "summary": "The average 30-year mortgage rate was 7.21% as of Dec 3, 2026, unchanged from Nov 25, 2026.",
    "source": "Freddie Mac, via FRED",
    "source_url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
    "history": [
-    [
-     "2023-12-28",
-     6.61
-    ],
     [
      "2024-01-25",
      6.69
@@ -1454,6 +1450,10 @@
     ],
     [
      "2026-11-25",
+     7.21
+    ],
+    [
+     "2026-12-03",
      7.21
     ]
    ],
