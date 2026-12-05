@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T22:03:38+00:00",
+ "generated_at": "2026-12-05T21:56:43+00:00",
  "metrics": [
   {
    "id": "cpi",
@@ -981,10 +981,10 @@
    "decimals": 2,
    "value": 4.0,
    "display": "3.75% to 4.00%",
-   "date": "2026-12-04",
-   "period": "Dec 4, 2026",
+   "date": "2026-12-05",
+   "period": "Dec 5, 2026",
    "change": 0.0,
-   "summary": "The Federal Reserve's target rate is 3.75% to 4.00% as of Dec 4, 2026, unchanged from Nov 30, 2026.",
+   "summary": "The Federal Reserve's target rate is 3.75% to 4.00% as of Dec 5, 2026, unchanged from Nov 30, 2026.",
    "source": "Federal Reserve, via FRED",
    "source_url": "https://fred.stlouisfed.org/series/DFEDTARU",
    "history": [
@@ -1129,7 +1129,7 @@
      4.0
     ],
     [
-     "2026-12-04",
+     "2026-12-05",
      4.0
     ]
    ],
