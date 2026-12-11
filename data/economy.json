@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T05:06:51+00:00",
+ "generated_at": "2026-12-11T07:11:40+00:00",
  "metrics": [
   {
    "id": "cpi",
@@ -7,19 +7,15 @@
    "unit": "%",
    "kind": "yoy",
    "decimals": 1,
-   "value": 3.74,
+   "value": 3.68,
    "display": "3.7%",
-   "date": "2026-09-01",
-   "period": "September 2026",
-   "change": 0.34,
-   "summary": "Consumer prices were up 3.7% from a year earlier in September 2026, up from 3.4%.",
+   "date": "2026-11-01",
+   "period": "November 2026",
+   "change": -0.06,
+   "summary": "Consumer prices were up 3.7% from a year earlier in November 2026, unchanged from September 2026.",
    "source": "BLS, Consumer Price Index",
    "source_url": "https://www.bls.gov/cpi/",
    "history": [
-    [
-     "2023-09-01",
-     3.7
-    ],
     [
      "2023-10-01",
      3.24
@@ -159,6 +155,10 @@
     [
      "2026-09-01",
      3.74
+    ],
+    [
+     "2026-11-01",
+     3.68
     ]
    ],
    "stale": false
@@ -169,19 +169,15 @@
    "unit": "%",
    "kind": "yoy",
    "decimals": 1,
-   "value": 2.56,
-   "display": "2.6%",
-   "date": "2026-09-01",
-   "period": "September 2026",
-   "change": 0.11,
-   "summary": "Prices excluding food and energy were up 2.6% from a year earlier in September 2026, up from 2.5%.",
+   "value": 2.89,
+   "display": "2.9%",
+   "date": "2026-11-01",
+   "period": "November 2026",
+   "change": 0.33,
+   "summary": "Prices excluding food and energy were up 2.9% from a year earlier in November 2026, up from 2.6%.",
    "source": "BLS, Consumer Price Index",
    "source_url": "https://www.bls.gov/cpi/",
    "history": [
-    [
-     "2023-09-01",
-     4.15
-    ],
     [
      "2023-10-01",
      4.03
@@ -321,6 +317,10 @@
     [
      "2026-09-01",
      2.56
+    ],
+    [
+     "2026-11-01",
+     2.89
     ]
    ],
    "stale": false
@@ -1141,12 +1141,12 @@
    "unit": "%",
    "kind": "level",
    "decimals": 2,
-   "value": 5.01,
-   "display": "5.01%",
-   "date": "2026-12-08",
-   "period": "Dec 8, 2026",
-   "change": 0.08,
-   "summary": "The 10-year Treasury yield was 5.01% as of Dec 8, 2026, up from 4.93%. It sits 0.18 points above the 2-year yield.",
+   "value": 4.92,
+   "display": "4.92%",
+   "date": "2026-12-09",
+   "period": "Dec 9, 2026",
+   "change": -0.01,
+   "summary": "The 10-year Treasury yield was 4.92% as of Dec 9, 2026, down from 4.93%. It sits 0.14 points above the 2-year yield.",
    "source": "U.S. Treasury, via FRED",
    "source_url": "https://fred.stlouisfed.org/series/DGS10",
    "history": [
@@ -1291,8 +1291,8 @@
      4.93
     ],
     [
-     "2026-12-08",
-     5.01
+     "2026-12-09",
+     4.92
     ]
    ],
    "stale": false
@@ -1303,12 +1303,12 @@
    "unit": "%",
    "kind": "level",
    "decimals": 2,
-   "value": 7.21,
-   "display": "7.21%",
-   "date": "2026-12-03",
-   "period": "Dec 3, 2026",
-   "change": 0.0,
-   "summary": "The average 30-year mortgage rate was 7.21% as of Dec 3, 2026, unchanged from Nov 25, 2026.",
+   "value": 7.23,
+   "display": "7.23%",
+   "date": "2026-12-10",
+   "period": "Dec 10, 2026",
+   "change": 0.02,
+   "summary": "The average 30-year mortgage rate was 7.23% as of Dec 10, 2026, up from 7.21%.",
    "source": "Freddie Mac, via FRED",
    "source_url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
    "history": [
@@ -1453,8 +1453,8 @@
      7.21
     ],
     [
-     "2026-12-03",
-     7.21
+     "2026-12-10",
+     7.23
     ]
    ],
    "stale": false
