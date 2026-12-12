@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T07:11:40+00:00",
+ "generated_at": "2026-12-12T07:08:29+00:00",
  "metrics": [
   {
    "id": "cpi",
@@ -979,12 +979,12 @@
    "unit": "range",
    "kind": "level",
    "decimals": 2,
-   "value": 4.0,
-   "display": "3.75% to 4.00%",
-   "date": "2026-12-09",
-   "period": "Dec 9, 2026",
-   "change": 0.0,
-   "summary": "The Federal Reserve's target rate is 3.75% to 4.00% as of Dec 9, 2026, unchanged from Nov 30, 2026.",
+   "value": 4.25,
+   "display": "4.00% to 4.25%",
+   "date": "2026-12-11",
+   "period": "Dec 11, 2026",
+   "change": 0.25,
+   "summary": "The Federal Reserve's target rate is 4.00% to 4.25% as of Dec 11, 2026, up from 4.00%.",
    "source": "Federal Reserve, via FRED",
    "source_url": "https://fred.stlouisfed.org/series/DFEDTARU",
    "history": [
@@ -1129,8 +1129,8 @@
      4.0
     ],
     [
-     "2026-12-09",
-     4.0
+     "2026-12-11",
+     4.25
     ]
    ],
    "stale": false
@@ -1141,12 +1141,12 @@
    "unit": "%",
    "kind": "level",
    "decimals": 2,
-   "value": 4.92,
-   "display": "4.92%",
-   "date": "2026-12-09",
-   "period": "Dec 9, 2026",
-   "change": -0.01,
-   "summary": "The 10-year Treasury yield was 4.92% as of Dec 9, 2026, down from 4.93%. It sits 0.14 points above the 2-year yield.",
+   "value": 4.93,
+   "display": "4.93%",
+   "date": "2026-12-10",
+   "period": "Dec 10, 2026",
+   "change": 0.0,
+   "summary": "The 10-year Treasury yield was 4.93% as of Dec 10, 2026, unchanged from Nov 30, 2026. It sits 0.15 points above the 2-year yield.",
    "source": "U.S. Treasury, via FRED",
    "source_url": "https://fred.stlouisfed.org/series/DGS10",
    "history": [
@@ -1291,8 +1291,8 @@
      4.93
     ],
     [
-     "2026-12-09",
-     4.92
+     "2026-12-10",
+     4.93
     ]
    ],
    "stale": false
