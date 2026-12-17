@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T22:14:48+00:00",
+ "generated_at": "2026-12-17T19:08:12+00:00",
  "metrics": [
   {
    "id": "cpi",
@@ -981,10 +981,10 @@
    "decimals": 2,
    "value": 4.25,
    "display": "4.00% to 4.25%",
-   "date": "2026-12-16",
-   "period": "Dec 16, 2026",
+   "date": "2026-12-17",
+   "period": "Dec 17, 2026",
    "change": 0.25,
-   "summary": "The Federal Reserve's target rate is 4.00% to 4.25% as of Dec 16, 2026, up from 4.00%.",
+   "summary": "The Federal Reserve's target rate is 4.00% to 4.25% as of Dec 17, 2026, up from 4.00%.",
    "source": "Federal Reserve, via FRED",
    "source_url": "https://fred.stlouisfed.org/series/DFEDTARU",
    "history": [
@@ -1129,7 +1129,7 @@
      4.0
     ],
     [
-     "2026-12-16",
+     "2026-12-17",
      4.25
     ]
    ],
@@ -1303,12 +1303,12 @@
    "unit": "%",
    "kind": "level",
    "decimals": 2,
-   "value": 7.23,
-   "display": "7.23%",
-   "date": "2026-12-10",
-   "period": "Dec 10, 2026",
-   "change": 0.02,
-   "summary": "The average 30-year mortgage rate was 7.23% as of Dec 10, 2026, up from 7.21%.",
+   "value": 7.15,
+   "display": "7.15%",
+   "date": "2026-12-17",
+   "period": "Dec 17, 2026",
+   "change": -0.06,
+   "summary": "The average 30-year mortgage rate was 7.15% as of Dec 17, 2026, down from 7.21%.",
    "source": "Freddie Mac, via FRED",
    "source_url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
    "history": [
@@ -1453,8 +1453,8 @@
      7.21
     ],
     [
-     "2026-12-10",
-     7.23
+     "2026-12-17",
+     7.15
     ]
    ],
    "stale": false
