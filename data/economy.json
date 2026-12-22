@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T22:08:25+00:00",
+ "generated_at": "2026-12-22T20:28:09+00:00",
  "metrics": [
   {
    "id": "cpi",
@@ -981,10 +981,10 @@
    "decimals": 2,
    "value": 4.25,
    "display": "4.00% to 4.25%",
-   "date": "2026-12-21",
-   "period": "Dec 21, 2026",
+   "date": "2026-12-22",
+   "period": "Dec 22, 2026",
    "change": 0.25,
-   "summary": "The Federal Reserve's target rate is 4.00% to 4.25% as of Dec 21, 2026, up from 4.00%.",
+   "summary": "The Federal Reserve's target rate is 4.00% to 4.25% as of Dec 22, 2026, up from 4.00%.",
    "source": "Federal Reserve, via FRED",
    "source_url": "https://fred.stlouisfed.org/series/DFEDTARU",
    "history": [
@@ -1129,7 +1129,7 @@
      4.0
     ],
     [
-     "2026-12-21",
+     "2026-12-22",
      4.25
     ]
    ],
