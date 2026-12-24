@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T20:00:41+00:00",
+ "generated_at": "2026-12-24T20:02:14+00:00",
  "metrics": [
   {
    "id": "cpi",
@@ -981,10 +981,10 @@
    "decimals": 2,
    "value": 4.25,
    "display": "4.00% to 4.25%",
-   "date": "2026-12-23",
-   "period": "Dec 23, 2026",
+   "date": "2026-12-24",
+   "period": "Dec 24, 2026",
    "change": 0.25,
-   "summary": "The Federal Reserve's target rate is 4.00% to 4.25% as of Dec 23, 2026, up from 4.00%.",
+   "summary": "The Federal Reserve's target rate is 4.00% to 4.25% as of Dec 24, 2026, up from 4.00%.",
    "source": "Federal Reserve, via FRED",
    "source_url": "https://fred.stlouisfed.org/series/DFEDTARU",
    "history": [
@@ -1129,7 +1129,7 @@
      4.0
     ],
     [
-     "2026-12-23",
+     "2026-12-24",
      4.25
     ]
    ],
@@ -1143,10 +1143,10 @@
    "decimals": 2,
    "value": 5.02,
    "display": "5.02%",
-   "date": "2026-12-21",
-   "period": "Dec 21, 2026",
+   "date": "2026-12-22",
+   "period": "Dec 22, 2026",
    "change": 0.09,
-   "summary": "The 10-year Treasury yield was 5.02% as of Dec 21, 2026, up from 4.93%. It sits 0.16 points above the 2-year yield.",
+   "summary": "The 10-year Treasury yield was 5.02% as of Dec 22, 2026, up from 4.93%. It sits 0.17 points above the 2-year yield.",
    "source": "U.S. Treasury, via FRED",
    "source_url": "https://fred.stlouisfed.org/series/DGS10",
    "history": [
@@ -1291,7 +1291,7 @@
      4.93
     ],
     [
-     "2026-12-21",
+     "2026-12-22",
      5.02
     ]
    ],
@@ -1303,12 +1303,12 @@
    "unit": "%",
    "kind": "level",
    "decimals": 2,
-   "value": 7.15,
-   "display": "7.15%",
-   "date": "2026-12-17",
-   "period": "Dec 17, 2026",
-   "change": -0.06,
-   "summary": "The average 30-year mortgage rate was 7.15% as of Dec 17, 2026, down from 7.21%.",
+   "value": 7.21,
+   "display": "7.21%",
+   "date": "2026-12-24",
+   "period": "Dec 24, 2026",
+   "change": 0.0,
+   "summary": "The average 30-year mortgage rate was 7.21% as of Dec 24, 2026, unchanged from Nov 25, 2026.",
    "source": "Freddie Mac, via FRED",
    "source_url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
    "history": [
@@ -1453,8 +1453,8 @@
      7.21
     ],
     [
-     "2026-12-17",
-     7.15
+     "2026-12-24",
+     7.21
     ]
    ],
    "stale": false
