@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T20:57:38+00:00",
+ "generated_at": "2027-01-01T21:23:32+00:00",
  "metrics": [
   {
    "id": "cpi",
@@ -981,17 +981,13 @@
    "decimals": 2,
    "value": 4.25,
    "display": "4.00% to 4.25%",
-   "date": "2026-12-31",
-   "period": "Dec 31, 2026",
-   "change": 0.25,
-   "summary": "The Federal Reserve's target rate is 4.00% to 4.25% as of Dec 31, 2026, up from 4.00%.",
+   "date": "2027-01-01",
+   "period": "Jan 1, 2027",
+   "change": 0.0,
+   "summary": "The Federal Reserve's target rate is 4.00% to 4.25% as of Jan 1, 2027, unchanged from Dec 31, 2026.",
    "source": "Federal Reserve, via FRED",
    "source_url": "https://fred.stlouisfed.org/series/DFEDTARU",
    "history": [
-    [
-     "2024-01-31",
-     5.5
-    ],
     [
      "2024-02-29",
      5.5
@@ -1131,6 +1127,10 @@
     [
      "2026-12-31",
      4.25
+    ],
+    [
+     "2027-01-01",
+     4.25
     ]
    ],
    "stale": false
@@ -1141,12 +1141,12 @@
    "unit": "%",
    "kind": "level",
    "decimals": 2,
-   "value": 5.07,
-   "display": "5.07%",
-   "date": "2026-12-29",
-   "period": "Dec 29, 2026",
-   "change": 0.14,
-   "summary": "The 10-year Treasury yield was 5.07% as of Dec 29, 2026, up from 4.93%. It sits 0.22 points above the 2-year yield.",
+   "value": 5.06,
+   "display": "5.06%",
+   "date": "2026-12-30",
+   "period": "Dec 30, 2026",
+   "change": 0.13,
+   "summary": "The 10-year Treasury yield was 5.06% as of Dec 30, 2026, up from 4.93%. It sits 0.23 points above the 2-year yield.",
    "source": "U.S. Treasury, via FRED",
    "source_url": "https://fred.stlouisfed.org/series/DGS10",
    "history": [
@@ -1291,8 +1291,8 @@
      4.93
     ],
     [
-     "2026-12-29",
-     5.07
+     "2026-12-30",
+     5.06
     ]
    ],
    "stale": false
