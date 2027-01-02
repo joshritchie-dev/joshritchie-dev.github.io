@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T21:23:32+00:00",
+ "generated_at": "2027-01-02T19:31:17+00:00",
  "metrics": [
   {
    "id": "cpi",
@@ -981,10 +981,10 @@
    "decimals": 2,
    "value": 4.25,
    "display": "4.00% to 4.25%",
-   "date": "2027-01-01",
-   "period": "Jan 1, 2027",
+   "date": "2027-01-02",
+   "period": "Jan 2, 2027",
    "change": 0.0,
-   "summary": "The Federal Reserve's target rate is 4.00% to 4.25% as of Jan 1, 2027, unchanged from Dec 31, 2026.",
+   "summary": "The Federal Reserve's target rate is 4.00% to 4.25% as of Jan 2, 2027, unchanged from Dec 31, 2026.",
    "source": "Federal Reserve, via FRED",
    "source_url": "https://fred.stlouisfed.org/series/DFEDTARU",
    "history": [
@@ -1129,7 +1129,7 @@
      4.25
     ],
     [
-     "2027-01-01",
+     "2027-01-02",
      4.25
     ]
    ],
